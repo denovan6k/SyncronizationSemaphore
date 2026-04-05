@@ -1,0 +1,5 @@
+Explanation
+
+Synchronizing on the method allows only one thread at a time, reducing concurrency.
+Synchronizing on the account objects or indexes instead locks only the accounts actually involved in a transfer,
+allowing multiple independent transfers to run at the same time and improving overall performance.
